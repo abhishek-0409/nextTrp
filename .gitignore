@@ -1,0 +1,17 @@
+.env
+.env.*
+!NexTtrp-backend/.env.example
+!NexTtrp-user/.env.example
+!NexTtrp-admin-app/.env.example
+!NexTtrp-vendor-app/.env.example
+
+node_modules/
+.next/
+dist/
+build/
+.expo/
+
+# Runtime log files - never commit these
+*.log
+*.err.log
+*.out.log
